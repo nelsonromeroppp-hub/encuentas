@@ -1,0 +1,18 @@
+id,area,comentario,polaridad_referencia,calculado,pos,neg,score,tokens_sent
+5,Docencia,Las clases son puntuales y se cumple el cronograma establecido en el plan de evaluación.,Neutra,Positiva,2.0,0.0,1.0,clase puntual cumplir cronograma establecido plan evaluacion
+8,Docencia,"No entiendo nada en las clases de cálculo, el docente va demasiado rápido y no responde dudas.",Negativa,Neutra,1.5,2.0,-0.1429,no entender nada clase calculo docente demasiado rapido no responder duda
+13,Infraestructura,Los baños del primer piso necesitan mantenimiento urgente y mejor limpieza.,Negativa,Positiva,2.0,1.0,0.3333,baño piso necesitar mantenimiento urgente limpieza
+20,Docencia,"No es que sea un mal profesor, pero le falta organizar mejor el tiempo de las prácticas.",Neutra,Negativa,0.0,1.0,-1.0,no profesor pero faltar organizar tiempo practica
+25,Docencia,Demasiada teoría y poca práctica en los laboratorios de programación.,Negativa,Neutra,0.0,0.0,0.0,demasiado teoria poco practica laboratorio programacion
+27,Plataforma Virtual,A veces las notificaciones de las tareas llegan con retraso al correo institucional.,Neutra,Negativa,0.0,1.0,-1.0,notificacion tarea llegar retraso correo institucional
+29,Docencia,Muy buen acompañamiento durante el desarrollo del trabajo de investigación.,Positiva,Neutra,0.0,0.0,0.0,acompañamiento desarrollo trabajo investigacion
+33,Infraestructura,Las sillas de las aulas del tercer piso están deterioradas e incómodas.,Negativa,Neutra,0.0,0.0,0.0,silla aula tercer piso deteriorada incomoda
+36,Plataforma Virtual,El foro de dudas funciona correctamente para comunicarse con los compañeros.,Neutra,Positiva,1.0,0.0,1.0,foro duda funcionar correctamente compañero
+38,Docencia,"Nunca entrega las notas a tiempo, llegamos al final del corte sin saber nuestro promedio.",Negativa,Neutra,0.0,0.0,0.0,nunca entregar nota tiempo llegar corte sin promedio
+43,Atención Administrativa,Te envían de una oficina a otra y nadie da solución definitiva al problema.,Negativa,Positiva,1.0,0.0,1.0,envir oficina nadie solucion definitivo problema
+46,Plataforma Virtual,La plataforma estuvo en mantenimiento el domingo por la madrugada.,Neutra,Positiva,1.0,0.0,1.0,plataforma mantenimiento domingo madrugada
+47,Infraestructura,La cafetería tiene precios muy altos y poca variedad de alimentos saludables.,Negativa,Neutra,0.0,0.0,0.0,cafeteria precio alto poco variedad alimento saludable
+52,Infraestructura,El proyector del aula 12 no tiene buena resolución y apenas se ve el código.,Negativa,Neutra,0.0,0.0,0.0,proyector aula no resolucion codigo
+55,Plataforma Virtual,Sería útil integrar recordatorios automáticos de entregas en la aplicación móvil.,Neutra,Positiva,1.0,0.0,1.0,util integrar recordatorio automatico entrega aplicacion movil
+59,Plataforma Virtual,El acceso mediante credenciales institucionales funciona sin inconvenientes.,Neutra,Positiva,2.0,0.0,1.0,acceso credencial institucional funcionar sin inconveniente
+60,Infraestructura,Sin internet en los laboratorios es imposible realizar las prácticas de redes.,Negativa,Positiva,2.0,0.0,1.0,sin internet laboratorio imposible practica red

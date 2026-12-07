@@ -1,0 +1,61 @@
+id,area,comentario,polaridad_referencia,calculado,pos,neg,score,tokens_sent
+1,Docencia,El profesor de Inteligencia Artificial explica con mucha claridad y ejemplos prácticos.,Positiva,Positiva,2.0,0.0,1.0,profesor inteligencia artificial explicar claridad ejemplo practico
+2,Plataforma Virtual,"La plataforma SAIA se cae cada vez que hay entrega de exámenes finales, es frustrante.",Negativa,Negativa,0.0,3.0,-1.0,plataforma saia caer entrega examen frustrante
+3,Infraestructura,Los aires acondicionados del bloque B no funcionan desde hace dos semanas.,Negativa,Negativa,0.0,1.0,-1.0,aire acondicionado bloque b no funcionar semana
+4,Atención Administrativa,El trámite de constancia de estudios fue rápido y el personal muy amable.,Positiva,Positiva,2.0,0.0,1.0,tramite constancia estudio rapido personal amable
+5,Docencia,Las clases son puntuales y se cumple el cronograma establecido en el plan de evaluación.,Neutra,Positiva,2.0,0.0,1.0,clase puntual cumplir cronograma establecido plan evaluacion
+6,Plataforma Virtual,Falta mejorar la velocidad de carga de los archivos PDF en el aula virtual.,Negativa,Negativa,0.0,1.0,-1.0,faltar mejorar velocidad carga archivo pdf aula virtual
+7,Biblioteca,Excelente colección digital y acceso rápido a bases de datos científicas.,Positiva,Positiva,5.0,0.0,1.0,excelente coleccion digital acceso rapido base dato cientifico
+8,Docencia,"No entiendo nada en las clases de cálculo, el docente va demasiado rápido y no responde dudas.",Negativa,Neutra,1.5,2.0,-0.1429,no entender nada clase calculo docente demasiado rapido no responder duda
+9,Infraestructura,El laboratorio de computación tiene equipos actualizados y buen acceso a internet.,Positiva,Positiva,1.0,0.0,1.0,laboratorio computacion equipo actualizado acceso internet
+10,Atención Administrativa,"Nadie contesta los correos en control de estudios, llevo 10 días esperando respuesta.",Negativa,Negativa,0.0,1.0,-1.0,nadie contestar correo control estudio esperar respuesta
+11,Docencia,La asignatura tiene buen contenido pero las evaluaciones son excesivamente largas.,Neutra,Neutra,0.0,0.0,0.0,asignatura contenido pero evaluacion excesivamente larga
+12,Plataforma Virtual,Me gusta que las clases grabadas queden disponibles en el enlace http://aula.edu.ve/rec,Positiva,Positiva,2.0,0.0,1.0,gustar clase grabado quedar disponible enlace
+13,Infraestructura,Los baños del primer piso necesitan mantenimiento urgente y mejor limpieza.,Negativa,Positiva,2.0,1.0,0.3333,baño piso necesitar mantenimiento urgente limpieza
+14,Docencia,"Excelente dominio del tema por parte del facilitador, motiva mucho a investigar.",Positiva,Positiva,5.0,0.0,1.0,excelente dominio tema facilitador motivar investigar
+15,Atención Administrativa,El horario de atención en caja es de 8:00 am a 3:00 pm de lunes a viernes.,Neutra,Neutra,0.0,0.0,0.0,horario atencion caja am pmir lunes viernes
+16,Plataforma Virtual,Tuve problemas para subir mi tarea en PDF porque el límite de tamaño es muy pequeño.,Negativa,Negativa,0.0,2.0,-1.0,problema subir tarea pdf limite tamaño pequeño
+17,Biblioteca,Las salas de estudio son silenciosas y cómodas para trabajar en equipo.,Positiva,Positiva,1.0,0.0,1.0,sala estudio silenciosa comodo trabajar equipo
+18,Docencia,El profesor sube las diapositivas un día antes de cada sesión.,Neutra,Neutra,0.0,0.0,0.0,profesor subir diapositiva sesion
+19,Infraestructura,La conexión WiFi en la cafetería y áreas comunes es pésima e inestable.,Negativa,Negativa,0.0,1.0,-1.0,conexion wifi cafeteria area comun pesima inestable
+20,Docencia,"No es que sea un mal profesor, pero le falta organizar mejor el tiempo de las prácticas.",Neutra,Negativa,0.0,1.0,-1.0,no profesor pero faltar organizar tiempo practica
+21,Atención Administrativa,"Pésima atención en la taquilla de inscripciones, hacen perder mucho tiempo.",Negativa,Negativa,0.0,2.0,-1.0,pesimo atencion taquilla inscripcion perder tiempo
+22,Plataforma Virtual,La interfaz del campus virtual es intuitiva y fácil de usar desde el teléfono.,Positiva,Positiva,2.0,0.0,1.0,interfaz campus virtual intuitivo facil telefono
+23,Docencia,Las retroalimentaciones de los proyectos llegan a tiempo y ayudan a mejorar.,Positiva,Positiva,2.0,0.0,1.0,retroalimentacion proyecto llegar tiempo ayudar mejorar
+24,Infraestructura,El estacionamiento es seguro y cuenta con buena iluminación nocturna.,Positiva,Positiva,2.0,0.0,1.0,estacionamiento seguro contar iluminacion nocturno
+25,Docencia,Demasiada teoría y poca práctica en los laboratorios de programación.,Negativa,Neutra,0.0,0.0,0.0,demasiado teoria poco practica laboratorio programacion
+26,Atención Administrativa,El proceso de inscripción en línea funcionó sin errores este semestre.,Positiva,Positiva,2.0,0.0,1.0,proceso inscripcion linea funcionar sin error semestre
+27,Plataforma Virtual,A veces las notificaciones de las tareas llegan con retraso al correo institucional.,Neutra,Negativa,0.0,1.0,-1.0,notificacion tarea llegar retraso correo institucional
+28,Infraestructura,Faltan enchufes en los salones para conectar las laptops durante las clases.,Negativa,Negativa,0.0,1.0,-1.0,faltar enchuf salon conectar laptops clase
+29,Docencia,Muy buen acompañamiento durante el desarrollo del trabajo de investigación.,Positiva,Neutra,0.0,0.0,0.0,acompañamiento desarrollo trabajo investigacion
+30,Biblioteca,El horario de la biblioteca debería extenderse hasta las 8 de la noche.,Neutra,Neutra,0.0,0.0,0.0,horario biblioteca deber noche
+31,Plataforma Virtual,Error 404 frecuente al intentar descargar las guías de estudio de la unidad 3.,Negativa,Negativa,0.0,1.0,-1.0,error frecuente intentar descargar guia estudio unidad
+32,Docencia,El docente fomenta el pensamiento crítico y el debate en cada encuentro.,Positiva,Positiva,1.0,0.0,1.0,docente fomentar pensamiento critico debate encuentro
+33,Infraestructura,Las sillas de las aulas del tercer piso están deterioradas e incómodas.,Negativa,Neutra,0.0,0.0,0.0,silla aula tercer piso deteriorada incomoda
+34,Atención Administrativa,Me atendieron sin demoras para resolver el problema con mi carga académica.,Positiva,Positiva,3.0,1.0,0.5,atender sin demora resolver problema carga academico
+35,Docencia,"El material de lectura está desactualizado, tiene referencias de hace 15 años.",Negativa,Negativa,0.0,1.0,-1.0,material lectura desactualizado referencia año
+36,Plataforma Virtual,El foro de dudas funciona correctamente para comunicarse con los compañeros.,Neutra,Positiva,1.0,0.0,1.0,foro duda funcionar correctamente compañero
+37,Infraestructura,Buena climatización y limpieza en el auditorio principal durante las conferencias.,Positiva,Positiva,2.0,0.0,1.0,climatizacion limpieza auditorio principal conferencia
+38,Docencia,"Nunca entrega las notas a tiempo, llegamos al final del corte sin saber nuestro promedio.",Negativa,Neutra,0.0,0.0,0.0,nunca entregar nota tiempo llegar corte sin promedio
+39,Atención Administrativa,Solicité una revisión de nota y el procedimiento siguió el reglamento.,Neutra,Neutra,0.0,0.0,0.0,solicitar revision nota procedimiento seguir reglamento
+40,Plataforma Virtual,¡Excelente actualización del sistema! Ahora es mucho más rápido descargar las calificaciones.,Positiva,Positiva,4.0,0.0,1.0,excelente actualizacion sistema mas rapido descargar calificacion
+41,Infraestructura,Hay mucho ruido externo cerca de las aulas de planta baja que interrumpe las clases.,Negativa,Negativa,0.0,2.0,-1.0,ruido externo cerca aula planta interrumpir clase
+42,Docencia,"Clases dinámicas, participativas y con casos de estudio reales de la industria.",Positiva,Positiva,2.0,0.0,1.0,clase dinamico participativo caso estudio real industria
+43,Atención Administrativa,Te envían de una oficina a otra y nadie da solución definitiva al problema.,Negativa,Positiva,1.0,0.0,1.0,envir oficina nadie solucion definitivo problema
+44,Biblioteca,El catálogo en línea permite reservar libros físicos sin necesidad de ir presencialmente.,Positiva,Positiva,2.0,0.0,1.0,catalogo linea permitir reservar libro fisico sin necesidad presencialmente
+45,Docencia,El contenido programático se cubrió en un 90% durante el lapso académico.,Neutra,Neutra,0.0,0.0,0.0,contenido programatico cubrir lapso academico
+46,Plataforma Virtual,La plataforma estuvo en mantenimiento el domingo por la madrugada.,Neutra,Positiva,1.0,0.0,1.0,plataforma mantenimiento domingo madrugada
+47,Infraestructura,La cafetería tiene precios muy altos y poca variedad de alimentos saludables.,Negativa,Neutra,0.0,0.0,0.0,cafeteria precio alto poco variedad alimento saludable
+48,Docencia,Gran calidad humana y profesional de los profesores de la facultad de ingeniería.,Positiva,Positiva,2.0,0.0,1.0,calidad humano profesional profesor facultad ingenieria
+49,Atención Administrativa,Falta información clara sobre los requisitos para el servicio comunitario.,Negativa,Negativa,0.0,1.0,-1.0,faltar informacion requisito servicio comunitario
+50,Plataforma Virtual,No pude presentar el cuestionario porque la página se quedó cargando infinitamente.,Negativa,Negativa,0.0,3.0,-1.0,no presentar cuestionario pagina quedar cargar infinitamente
+51,Docencia,El profesor utiliza herramientas de inteligencia artificial para enriquecer las prácticas.,Positiva,Positiva,1.0,0.0,1.0,profesor utilizar herramienta inteligencia artificial enriquecer practica
+52,Infraestructura,El proyector del aula 12 no tiene buena resolución y apenas se ve el código.,Negativa,Neutra,0.0,0.0,0.0,proyector aula no resolucion codigo
+53,Atención Administrativa,La entrega de carnets estudiantiles se realizó en la fecha anunciada.,Neutra,Neutra,0.0,0.0,0.0,entrega carnet estudiantil fecha anunciado
+54,Docencia,"Aunque el tema es complejo, el docente tiene paciencia para explicar varias veces.",Positiva,Positiva,1.0,0.0,1.0,aunque tema complejo docente paciencia explicar
+55,Plataforma Virtual,Sería útil integrar recordatorios automáticos de entregas en la aplicación móvil.,Neutra,Positiva,1.0,0.0,1.0,util integrar recordatorio automatico entrega aplicacion movil
+56,Infraestructura,Excelente mantenimiento de las áreas verdes y espacios recreativos del campus.,Positiva,Positiva,3.0,0.0,1.0,excelente mantenimiento area verde espacio recreativo campus
+57,Docencia,Las instrucciones de la actividad evaluativa eran confusas y contradictorias.,Negativa,Negativa,0.0,1.0,-1.0,instruccion actividad evaluativo confuso contradictoria
+58,Atención Administrativa,Muy buena disposición del coordinador de carrera para orientar a los nuevos ingresos.,Positiva,Positiva,2.0,0.0,1.0,disposicion coordinador carrera orientar ingreso
+59,Plataforma Virtual,El acceso mediante credenciales institucionales funciona sin inconvenientes.,Neutra,Positiva,2.0,0.0,1.0,acceso credencial institucional funcionar sin inconveniente
+60,Infraestructura,Sin internet en los laboratorios es imposible realizar las prácticas de redes.,Negativa,Positiva,2.0,0.0,1.0,sin internet laboratorio imposible practica red

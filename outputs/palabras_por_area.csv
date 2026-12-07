@@ -1,0 +1,26 @@
+area,n_area,termino,count_tokens,n_comentarios_con_termino,proporcion
+Atención Administrativa,11,problema,2,2,0.1818
+Atención Administrativa,11,estudio,2,2,0.1818
+Atención Administrativa,11,inscripcion,2,2,0.1818
+Atención Administrativa,11,atencion,2,2,0.1818
+Atención Administrativa,11,taquilla,1,1,0.0909
+Biblioteca,4,trabajar,1,1,0.25
+Biblioteca,4,silenciosa,1,1,0.25
+Biblioteca,4,sala,1,1,0.25
+Biblioteca,4,reservar,1,1,0.25
+Biblioteca,4,rapido,1,1,0.25
+Docencia,19,profesor,5,5,0.2632
+Docencia,19,tiempo,3,3,0.1579
+Docencia,19,practica,3,3,0.1579
+Docencia,19,clase,3,3,0.1579
+Docencia,19,docente,3,3,0.1579
+Infraestructura,13,aula,3,3,0.2308
+Infraestructura,13,cafeteria,2,2,0.1538
+Infraestructura,13,laboratorio,2,2,0.1538
+Infraestructura,13,limpieza,2,2,0.1538
+Infraestructura,13,mantenimiento,2,2,0.1538
+Plataforma Virtual,13,virtual,2,2,0.1538
+Plataforma Virtual,13,tarea,2,2,0.1538
+Plataforma Virtual,13,funcionar,2,2,0.1538
+Plataforma Virtual,13,pdf,2,2,0.1538
+Plataforma Virtual,13,plataforma,2,2,0.1538

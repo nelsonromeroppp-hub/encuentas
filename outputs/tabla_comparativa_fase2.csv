@@ -1,0 +1,6 @@
+caso,id,original,texto_tfidf,texto_sentimiento
+URL,12,Me gusta que las clases grabadas queden disponibles en el enlace http://aula.edu.ve/rec,gustar clase grabado quedar disponible enlace,gustar clase grabado quedar disponible enlace
+negación,8,"No entiendo nada en las clases de cálculo, el docente va demasiado rápido y no responde dudas.",entender clase calculo docente rapido responder duda,no entender nada clase calculo docente demasiado rapido no responder duda
+números,31,Error 404 frecuente al intentar descargar las guías de estudio de la unidad 3.,error frecuente intentar descargar guia estudio unidad,error frecuente intentar descargar guia estudio unidad
+tildes,4,El trámite de constancia de estudios fue rápido y el personal muy amable.,tramite constancia estudio rapido personal amable,tramite constancia estudio rapido personal amable
+pero contrastivo,11,La asignatura tiene buen contenido pero las evaluaciones son excesivamente largas.,asignatura contenido evaluacion excesivamente larga,asignatura contenido pero evaluacion excesivamente larga
